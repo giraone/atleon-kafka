@@ -1,0 +1,27 @@
+# See https://ui.docs.kafbat.io/configuration
+
+auth:
+  type: DISABLED # DISABLED, LOGIN_FORM
+
+kafka:
+  clusters:
+    - name: docker-cluster
+      readOnly: false
+      bootstrapServers: 'kafka-1:9092'
+      properties: {}
+#        security.protocol: SASL_PLAINTEXT
+#        sasl.mechanism: PLAINTEXT
+#        sasl.jaas.config: org.apache.kafka.common.security.plain.PlainLoginModule required username="USERNAME" password="PASSWORD";
+      producerProperties: {}
+      consumerProperties: {}
+      kafkaConnect: []
+      masking: []
+      serde: []
+rbac:
+  roles: []
+webclient: {}
+
+
+
+
+
